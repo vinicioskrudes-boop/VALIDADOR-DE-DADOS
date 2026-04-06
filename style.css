@@ -1,0 +1,72 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body.claro {
+    background-color: #fff;
+    color: #000;
+}
+
+body.escuro{
+    background-color: #000;
+    color: #fff;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background: #f0f2f5;
+    font-family: Arial, sans-serif;
+}
+.container {
+    width: 420px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+body.escuro .container {
+    background-color: #111;
+    color: #fff;
+    box-shadow: 0 5px 20px rgba(255,255,255,0.1);
+}
+
+input {
+    width: 90%;
+    padding: 15px;
+    margin: 8px;
+    border: 1px solid #094fb8;
+    border-radius: 5px;
+
+}
+button {
+    width: 50%;
+    padding: 10px;
+    margin: 8px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(30, 255, 0);
+    cursor: pointer;
+}
+
+body.escuro button {
+    background-color: #00c853;
+}
+
+button:hover{
+    background-color: #05830c;
+}
+
+
+body.escuro input {
+    background-color: #222;
+    color: #fff;
+    border: 1px solid #00c853;
+}

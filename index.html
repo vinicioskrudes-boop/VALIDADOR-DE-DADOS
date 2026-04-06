@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>VALIDADOR DE DADOS</title>
+</head>
+<body>
+    <div class="container">
+        <body class="claro"></body>
+        <h1>Sistema de Cadastro</h1>
+
+        <input type="text" id="nome" placeholder="Nome e sobrenome" maxlength="15">
+        <button onClick="validarNOME()">ENVIAR</button>
+
+        <input type="text" id="cpf" placeholder="000.000.000-00" maxlength="14">
+        <button onClick="validarCPF()">ENVIAR</button>
+
+        <button onclick="toggleTema()">Mudar Tema</button>
+        <p id="mensagem"></p>
+    </div>
+
+
+    <script src="scripts.js"></script>
+</body>
+</html>
